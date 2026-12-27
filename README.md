@@ -71,6 +71,7 @@ Laravel shipped a first-party AI SDK, an MCP toolkit, official agent skills and 
 ## Learning
 
 - [Building AI Agents with Laravel](https://www.youtube.com/watch?v=vTurdmBklXc) - Talk: how an agency builds AI agents for clients with Laravel and LarAgent.
+- [Custom providers in Laravel AI and Prism PHP](https://gist.github.com/robertkeus/c6b501191f41de936205fc0cb0249452) - Test chat, embeddings, stream handling and reranking with GreenPT and Laravel HTTP fakes.
 - [Laravel AI blog](https://laravel.com/blog/category/laravel-ai) - Official posts: benchmarks, multi-agent workflows, evals, MCP apps and production guides.
 - [Laravel Launches an Open Directory of AI Agent Skills](https://laravel-news.com/laravel-skills) - Laravel News overview of the skills directory and how to install from it.
 - [Leveraging AI for Laravel Development](https://laracasts.com/series/leveraging-ai-for-laravel-development) - Laracasts series: speed up Laravel development with agents, prompting, skills and workflows.
